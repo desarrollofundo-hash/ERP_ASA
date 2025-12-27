@@ -1,0 +1,3618 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86_64.v8-xfa.props" Condition="Exists('..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86_64.v8-xfa.props')" />
+  <Import Project="..\packages\Costura.Fody.6.0.0\build\Costura.Fody.props" Condition="Exists('..\packages\Costura.Fody.6.0.0\build\Costura.Fody.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B933DC72-310B-4C24-8157-0A39767E7FEF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ERPASA</RootNamespace>
+    <AssemblyName>ERPASA</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+    <PublishUrl>D:\GALBERTO\OneDrive - AGRICOLA SANTA AZUL S.R.L\Biblioteca\Documentos\publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <UpdateUrl>http://localhost/ERPASA/</UpdateUrl>
+    <ApplicationRevision>123</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>0</WarningLevel>
+    <GenerateSerializationAssemblies>On</GenerateSerializationAssemblies>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>logodani.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>386A13EA63CC7314A12BA467AFDB01A7A6479CFF</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>
+    </ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>
+    </StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>true</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>Custom</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Auth0.Core, Version=7.39.0.0, Culture=neutral, PublicKeyToken=afe355c419914736, processorArchitecture=MSIL">
+      <HintPath>..\packages\Auth0.Core.7.39.0\lib\net462\Auth0.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Auth0.ManagementApi, Version=7.39.0.0, Culture=neutral, PublicKeyToken=afe355c419914736, processorArchitecture=MSIL">
+      <HintPath>..\packages\Auth0.ManagementApi.7.39.0\lib\net462\Auth0.ManagementApi.dll</HintPath>
+    </Reference>
+    <Reference Include="AutoUpdater, Version=1.0.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\AutoUpdater.1.0.1.0\lib\net40\AutoUpdater.dll</HintPath>
+    </Reference>
+    <Reference Include="BarcodeStandard, Version=3.1.3.0, Culture=neutral, PublicKeyToken=5f09bda868cc39e7, processorArchitecture=MSIL">
+      <HintPath>..\packages\BarcodeLib.3.1.3\lib\netstandard2.0\BarcodeStandard.dll</HintPath>
+    </Reference>
+    <Reference Include="CircularProgressBar, Version=2.8.0.16, Culture=neutral, PublicKeyToken=310fd07b25df79b3, processorArchitecture=MSIL">
+      <HintPath>..\packages\CircularProgressBar.2.8.0.16\lib\net40\CircularProgressBar.dll</HintPath>
+    </Reference>
+    <Reference Include="Costura, Version=6.0.0.0, Culture=neutral, PublicKeyToken=9919ef960d84173d, processorArchitecture=MSIL">
+      <HintPath>..\packages\Costura.Fody.6.0.0\lib\netstandard2.0\Costura.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Design, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="DocumentFormat.OpenXml, Version=3.3.0.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.3.3.0\lib\net46\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml.Framework, Version=3.3.0.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.Framework.3.3.0\lib\net46\DocumentFormat.OpenXml.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus, Version=7.7.3.0, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.7.7.3\lib\net462\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus.Interfaces, Version=8.0.0.0, Culture=neutral, PublicKeyToken=a694d7f3b0907a61, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.Interfaces.8.0.0\lib\net462\EPPlus.Interfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus.System.Drawing, Version=7.7.0.0, Culture=neutral, PublicKeyToken=2308d35469c9bac0, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.System.Drawing.7.7.0\lib\net462\EPPlus.System.Drawing.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelDataReader, Version=3.6.0.0, Culture=neutral, PublicKeyToken=93517dbe6a4012fa, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelDataReader.3.6.0\lib\net45\ExcelDataReader.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelDataReader.DataSet, Version=3.6.0.0, Culture=neutral, PublicKeyToken=93517dbe6a4012fa, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelDataReader.DataSet.3.6.0\lib\net35\ExcelDataReader.DataSet.dll</HintPath>
+    </Reference>
+    <Reference Include="Ghostscript.NET, Version=1.3.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Ghostscript.NET.1.3.1\lib\netstandard2.0\Ghostscript.NET.dll</HintPath>
+    </Reference>
+    <Reference Include="Gma.QrCodeNet.Encoding, Version=0.4.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\QrCode.Net.0.4.0.0\lib\net45\Gma.QrCodeNet.Encoding.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis, Version=1.70.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.1.70.0\lib\net462\Google.Apis.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Auth, Version=1.70.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.Auth.1.70.0\lib\net462\Google.Apis.Auth.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Core, Version=1.70.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.Core.1.70.0\lib\net462\Google.Apis.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Drive.v3, Version=1.70.0.3834, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.Drive.v3.1.70.0.3834\lib\net462\Google.Apis.Drive.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=1.4.2.13, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
+      <HintPath>..\packages\SharpZipLib.1.4.2\lib\netstandard2.0\ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="Krypton.Toolkit, Version=95.25.6.174, Culture=neutral, PublicKeyToken=a87e673e9ecb6e8e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Krypton.Toolkit.95.25.6.174\lib\net472\Krypton.Toolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework, Version=1.2.0.3, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroFramework.RunTime.1.2.0.3\lib\net40-Client\MetroFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Design, Version=1.2.0.3, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroFramework.Design.1.2.0.3\lib\net40\MetroFramework.Design.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MetroFramework.Fonts, Version=1.2.0.3, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroFramework.Fonts.1.2.0.3\lib\net40\MetroFramework.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.7.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.IO.RecyclableMemoryStream, Version=3.0.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IO.RecyclableMemoryStream.3.0.1\lib\netstandard2.0\Microsoft.IO.RecyclableMemoryStream.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportViewer.WinForms.10.0.40219.1\lib\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Registry, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Win32.Registry.5.0.0\lib\net461\Microsoft.Win32.Registry.dll</HintPath>
+    </Reference>
+    <Reference Include="NetBarcode, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\NetBarcode.1.7.2\lib\netstandard2.0\NetBarcode.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfiumViewer, Version=2.13.0.0, Culture=neutral, PublicKeyToken=91e4789cfb0609e0, processorArchitecture=MSIL">
+      <HintPath>..\packages\PdfiumViewer.2.13.0.0\lib\net20\PdfiumViewer.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="QRCoder, Version=1.4.3.0, Culture=neutral, PublicKeyToken=c4ed5b9ae8358a28, processorArchitecture=MSIL">
+      <HintPath>..\packages\QRCoder.1.4.3\lib\net40\QRCoder.dll</HintPath>
+    </Reference>
+    <Reference Include="SixLabors.Fonts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13, processorArchitecture=MSIL">
+      <HintPath>..\packages\SixLabors.Fonts.1.0.0\lib\netstandard2.0\SixLabors.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="SixLabors.ImageSharp, Version=2.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13, processorArchitecture=MSIL">
+      <HintPath>..\packages\SixLabors.ImageSharp.2.1.9\lib\net472\SixLabors.ImageSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="SixLabors.ImageSharp.Drawing, Version=1.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13, processorArchitecture=MSIL">
+      <HintPath>..\packages\SixLabors.ImageSharp.Drawing.1.0.0\lib\net472\SixLabors.ImageSharp.Drawing.dll</HintPath>
+    </Reference>
+    <Reference Include="SkiaSharp, Version=2.88.0.0, Culture=neutral, PublicKeyToken=0738eb9f132ed756, processorArchitecture=MSIL">
+      <HintPath>..\packages\SkiaSharp.2.88.6\lib\net462\SkiaSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ComponentModel.Annotations.5.0.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Composition.Runtime, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing.Common, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Drawing.Common.8.0.8\lib\net462\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Abstractions, Version=22.0.12.0, Culture=neutral, PublicKeyToken=96bf224d23c43e59, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Abstractions.22.0.12\lib\net472\System.IO.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.IO.Compression.ZipFile, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Compression.ZipFile.4.3.0\lib\net46\System.IO.Compression.ZipFile.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Printing" />
+    <Reference Include="System.Resources.Extensions, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Resources.Extensions.7.0.0\lib\net462\System.Resources.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.AccessControl, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.AccessControl.5.0.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Xml, Version=8.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Xml.8.0.2\lib\net462\System.Security.Cryptography.Xml.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Principal.Windows.5.0.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding.CodePages, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encoding.CodePages.5.0.0\lib\net461\System.Text.Encoding.CodePages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.7.0.0\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=7.0.0.3, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.7.0.3\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="TestableIO.System.IO.Abstractions, Version=22.0.12.0, Culture=neutral, PublicKeyToken=96bf224d23c43e59, processorArchitecture=MSIL">
+      <HintPath>..\packages\TestableIO.System.IO.Abstractions.22.0.12\lib\net472\TestableIO.System.IO.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="TestableIO.System.IO.Abstractions.Wrappers, Version=22.0.12.0, Culture=neutral, PublicKeyToken=96bf224d23c43e59, processorArchitecture=MSIL">
+      <HintPath>..\packages\TestableIO.System.IO.Abstractions.Wrappers.22.0.12\lib\net472\TestableIO.System.IO.Abstractions.Wrappers.dll</HintPath>
+    </Reference>
+    <Reference Include="Testably.Abstractions.FileSystem.Interface, Version=9.0.0.0, Culture=neutral, PublicKeyToken=f24346c8579fcb48, processorArchitecture=MSIL">
+      <HintPath>..\packages\Testably.Abstractions.FileSystem.Interface.9.0.0\lib\netstandard2.0\Testably.Abstractions.FileSystem.Interface.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="WinFormAnimation, Version=1.6.0.4, Culture=neutral, PublicKeyToken=310fd07b25df79b3, processorArchitecture=MSIL">
+      <HintPath>..\packages\WinFormAnimation.1.6.0.4\lib\net40\WinFormAnimation.dll</HintPath>
+    </Reference>
+    <Reference Include="zxing, Version=0.16.11.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZXing.Net.0.16.11\lib\net47\zxing.dll</HintPath>
+    </Reference>
+    <Reference Include="zxing.presentation, Version=0.16.11.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZXing.Net.0.16.11\lib\net47\zxing.presentation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Actualizacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Actualizacion.Designer.cs">
+      <DependentUpon>Frm_Actualizacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarPersonalObservado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarPersonalObservado.Designer.cs">
+      <DependentUpon>Frm_CargarPersonalObservado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarTareoFinalDiario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarTareoFinalDiario.Designer.cs">
+      <DependentUpon>Frm_CargarTareoFinalDiario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_Cargar_ProgHectarea.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_Cargar_ProgHectarea.Designer.cs">
+      <DependentUpon>Frm_Cargar_ProgHectarea.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Almacen\Frm_ReporteAbastecimiento_Corte.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Almacen\Frm_ReporteAbastecimiento_Corte.Designer.cs">
+      <DependentUpon>Frm_ReporteAbastecimiento_Corte.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\FrmResumenEnvio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\FrmResumenEnvio.Designer.cs">
+      <DependentUpon>FrmResumenEnvio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_RegistrarHomologacionPresent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_RegistrarHomologacionPresent.Designer.cs">
+      <DependentUpon>Frm_RegistrarHomologacionPresent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\CrystalReportRindeCuenta.cs">
+      <DependentUpon>CrystalReportRindeCuenta.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\CrystalReportPlanillaMovilidad.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReportPlanillaMovilidad.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Dts_RendicionGasto.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Dts_RendicionGasto.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_DetalleGastoPrint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_DetalleGastoPrint.Designer.cs">
+      <DependentUpon>Frm_DetalleGastoPrint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_DetalleMovilidadPrint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_DetalleMovilidadPrint.Designer.cs">
+      <DependentUpon>Frm_DetalleMovilidadPrint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_Rep_RindeCuentas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_Rep_RindeCuentas.Designer.cs">
+      <DependentUpon>Frm_Rep_RindeCuentas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\frm_AgregarSticker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\frm_AgregarSticker.Designer.cs">
+      <DependentUpon>frm_AgregarSticker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comercial\frm_EliminarLiquidacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comercial\frm_EliminarLiquidacion.Designer.cs">
+      <DependentUpon>frm_EliminarLiquidacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comercial\Frm_RegistrarPesoPresentacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comercial\Frm_RegistrarPesoPresentacion.Designer.cs">
+      <DependentUpon>Frm_RegistrarPesoPresentacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarPuntosPlanilla.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarPuntosPlanilla.Designer.cs">
+      <DependentUpon>Frm_CargarPuntosPlanilla.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarCategoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarCategoria.Designer.cs">
+      <DependentUpon>frm_BuscarCategoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comercial\Frm_CargarLiquidacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comercial\Frm_CargarLiquidacion.Designer.cs">
+      <DependentUpon>Frm_CargarLiquidacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comercial\frm_BuscarLiquidacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comercial\frm_BuscarLiquidacion.Designer.cs">
+      <DependentUpon>frm_BuscarLiquidacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_RepDetalle_RindeGastoNisira.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_RepDetalle_RindeGastoNisira.Designer.cs">
+      <DependentUpon>Frm_RepDetalle_RindeGastoNisira.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_RepMovilidad_RindeCuentas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_RepMovilidad_RindeCuentas.Designer.cs">
+      <DependentUpon>Frm_RepMovilidad_RindeCuentas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\CrystalReportDestajoSticker.cs">
+      <DependentUpon>CrystalReportDestajoSticker.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\CrystalReportDestPres2.cs">
+      <DependentUpon>CrystalReportDestPres2.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\CrystalReportDestPres3.cs">
+      <DependentUpon>CrystalReportDestPres3.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\DestajoStickerModel.cs" />
+    <Compile Include="Frm_DestajoUva\FrmSeleccionImpresora.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\FrmSeleccionImpresora.Designer.cs">
+      <DependentUpon>FrmSeleccionImpresora.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ImpresionPresentDest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ImpresionPresentDest.Designer.cs">
+      <DependentUpon>Frm_ImpresionPresentDest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ProrrateoCajasPersona.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ProrrateoCajasPersona.Designer.cs">
+      <DependentUpon>Frm_ProrrateoCajasPersona.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_EnviarCuadreAExtech.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_EnviarCuadreAExtech.Designer.cs">
+      <DependentUpon>Frm_EnviarCuadreAExtech.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ReporteCuadreCajes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ReporteCuadreCajes.Designer.cs">
+      <DependentUpon>Frm_ReporteCuadreCajes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_CierreProcesoDia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_CierreProcesoDia.Designer.cs">
+      <DependentUpon>Frm_CierreProcesoDia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ReporteAvanceGrupal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ReporteAvanceGrupal.Designer.cs">
+      <DependentUpon>Frm_ReporteAvanceGrupal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ReporteDestajo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ReporteDestajo.Designer.cs">
+      <DependentUpon>Frm_ReporteDestajo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\frm_BuscarApp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\frm_BuscarApp.Designer.cs">
+      <DependentUpon>frm_BuscarApp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarEmpresa2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarEmpresa2.Designer.cs">
+      <DependentUpon>frm_BuscarEmpresa2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarEstado2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarEstado2.Designer.cs">
+      <DependentUpon>frm_BuscarEstado2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarArea.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarArea.Designer.cs">
+      <DependentUpon>frm_BuscarArea.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarPolitica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarPolitica.Designer.cs">
+      <DependentUpon>frm_BuscarPolitica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarEstado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarEstado.Designer.cs">
+      <DependentUpon>frm_BuscarEstado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarConsumidor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarConsumidor.Designer.cs">
+      <DependentUpon>frm_BuscarConsumidor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarGerencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarGerencia.Designer.cs">
+      <DependentUpon>frm_BuscarGerencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarTipoGasto2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarTipoGasto2.Designer.cs">
+      <DependentUpon>frm_BuscarTipoGasto2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarTipoGasto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarTipoGasto.Designer.cs">
+      <DependentUpon>frm_BuscarTipoGasto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarEmpresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarEmpresa.Designer.cs">
+      <DependentUpon>frm_BuscarEmpresa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_CampanaConsumidor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_CampanaConsumidor.Designer.cs">
+      <DependentUpon>Frm_CampanaConsumidor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_ClasificacionCeco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_ClasificacionCeco.Designer.cs">
+      <DependentUpon>Frm_ClasificacionCeco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_CecoCargaMasiva.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_CecoCargaMasiva.Designer.cs">
+      <DependentUpon>frm_CecoCargaMasiva.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_CargarCumplimiento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_CargarCumplimiento.Designer.cs">
+      <DependentUpon>Frm_CargarCumplimiento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_ContCumplimientoMasivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_ContCumplimientoMasivo.Designer.cs">
+      <DependentUpon>frm_ContCumplimientoMasivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_TablasMaestrasRendicion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_TablasMaestrasRendicion.Designer.cs">
+      <DependentUpon>Frm_TablasMaestrasRendicion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_TablasMaestras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_TablasMaestras.Designer.cs">
+      <DependentUpon>Frm_TablasMaestras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_ClasificacionPartidas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_ClasificacionPartidas.Designer.cs">
+      <DependentUpon>Frm_ClasificacionPartidas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\CrystalReportDestPresentacion.cs">
+      <DependentUpon>CrystalReportDestPresentacion.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\DataSet_DestajoUva.cs">
+      <DependentUpon>DataSet_DestajoUva.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\DataSet_DestajoUva.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet_DestajoUva.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ImpresionStikerPresentacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ImpresionStikerPresentacion.Designer.cs">
+      <DependentUpon>Frm_ImpresionStikerPresentacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_Cargar_Obs_Cobertura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_Cargar_Obs_Cobertura.Designer.cs">
+      <DependentUpon>Frm_Cargar_Obs_Cobertura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_Cargar_Prod_KgProyectado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_Cargar_Prod_KgProyectado.Designer.cs">
+      <DependentUpon>Frm_Cargar_Prod_KgProyectado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_ProgramacionTerceros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_ProgramacionTerceros.Designer.cs">
+      <DependentUpon>Frm_Cargar_ProgramacionTerceros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_LogisticaCapacitacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_LogisticaCapacitacion.Designer.cs">
+      <DependentUpon>Frm_Cargar_LogisticaCapacitacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_PartidasCargaMasiva.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_PartidasCargaMasiva.Designer.cs">
+      <DependentUpon>frm_PartidasCargaMasiva.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarUsuarioAPP_3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\frm_BuscarUsuarioAPP_3.designer.cs">
+      <DependentUpon>frm_BuscarUsuarioAPP_3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\frm_versionAPP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\frm_versionAPP.Designer.cs">
+      <DependentUpon>frm_versionAPP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Usuario\CambiarContrasena.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Usuario\CambiarContrasena.Designer.cs">
+      <DependentUpon>CambiarContrasena.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Usuario\RecuperarContraseña.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Usuario\RecuperarContraseña.Designer.cs">
+      <DependentUpon>RecuperarContraseña.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_DetalleInsumosVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_DetalleInsumosVehiculo.designer.cs">
+      <DependentUpon>frm_DetalleInsumosVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_EditarEficienciaMaquinaria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_EditarEficienciaMaquinaria.Designer.cs">
+      <DependentUpon>frm_EditarEficienciaMaquinaria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_AgregarInsumo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_AgregarInsumo.Designer.cs">
+      <DependentUpon>frm_AgregarInsumo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_AgregarEficienciaMaquinaria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_AgregarEficienciaMaquinaria.Designer.cs">
+      <DependentUpon>frm_AgregarEficienciaMaquinaria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_EficienciaMaquinaria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_EficienciaMaquinaria.Designer.cs">
+      <DependentUpon>Frm_EficienciaMaquinaria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_CampanaSucursal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_CampanaSucursal.Designer.cs">
+      <DependentUpon>Frm_CampanaSucursal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_MantenimientoInsumos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_MantenimientoInsumos.Designer.cs">
+      <DependentUpon>Frm_MantenimientoInsumos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_ProximosMantPreventivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_ProximosMantPreventivo.Designer.cs">
+      <DependentUpon>Frm_ProximosMantPreventivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_ReporteKilometraje.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_ReporteKilometraje.Designer.cs">
+      <DependentUpon>Frm_ReporteKilometraje.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Msbox\cu_excel_progressForm.cs" />
+    <Compile Include="Msbox\frm_guardando.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Msbox\frm_guardando.Designer.cs">
+      <DependentUpon>frm_guardando.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Msbox\frm_dowloadExcel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Msbox\frm_dowloadExcel.Designer.cs">
+      <DependentUpon>frm_dowloadExcel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Msbox\frm_cargando.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Msbox\frm_cargando.Designer.cs">
+      <DependentUpon>frm_cargando.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_RegistrarLecturaDestajo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_RegistrarLecturaDestajo.Designer.cs">
+      <DependentUpon>Frm_RegistrarLecturaDestajo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Planilla\Frm_Registrar_VacTruncasDev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Planilla\Frm_Registrar_VacTruncasDev.Designer.cs">
+      <DependentUpon>Frm_Registrar_VacTruncasDev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\CrystalReportDestajoUva.cs">
+      <DependentUpon>CrystalReportDestajoUva.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_EstadosPT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_EstadosPT.Designer.cs">
+      <DependentUpon>Frm_EstadosPT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_NuevaProgMaqPresentacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_NuevaProgMaqPresentacion.Designer.cs">
+      <DependentUpon>Frm_NuevaProgMaqPresentacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ImpresionStiker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_DestajoUva\Frm_ImpresionStiker.Designer.cs">
+      <DependentUpon>Frm_ImpresionStiker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_NuevaProgramacionPallets.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_NuevaProgramacionPallets.Designer.cs">
+      <DependentUpon>Frm_NuevaProgramacionPallets.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_ProgMaqPresentacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_ProgMaqPresentacion.Designer.cs">
+      <DependentUpon>Frm_ProgMaqPresentacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_ProgramacionPallets.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_ProgramacionPallets.Designer.cs">
+      <DependentUpon>Frm_ProgramacionPallets.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_BrixAcidez.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_BrixAcidez.Designer.cs">
+      <DependentUpon>Frm_Reporte_BrixAcidez.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_ControlDefectos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_ControlDefectos.Designer.cs">
+      <DependentUpon>Frm_Reporte_ControlDefectos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_RepDetalle_RindeCuentas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Contabilidad\Frm_RepDetalle_RindeCuentas.Designer.cs">
+      <DependentUpon>Frm_RepDetalle_RindeCuentas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_LiberacionPalet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_LiberacionPalet.Designer.cs">
+      <DependentUpon>Frm_Reporte_LiberacionPalet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_ParadasMaquina.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_ParadasMaquina.Designer.cs">
+      <DependentUpon>Frm_Reporte_ParadasMaquina.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\For_Impresion\Frm_ImpresionVS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\For_Impresion\Frm_ImpresionVS.Designer.cs">
+      <DependentUpon>Frm_ImpresionVS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_Comedor\CryRepFotosheckPlacaIA.cs">
+      <DependentUpon>CryRepFotosheckPlacaIA.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reportes\Report RDLC\Transporte\DataSetQrPlaca.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetQrPlaca.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarOcupabilidadCampExternos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarOcupabilidadCampExternos.Designer.cs">
+      <DependentUpon>Frm_CargarOcupabilidadCampExternos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarMarcacionCampamento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarMarcacionCampamento.Designer.cs">
+      <DependentUpon>Frm_CargarMarcacionCampamento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarDescuentoPlanilla.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarDescuentoPlanilla.Designer.cs">
+      <DependentUpon>Frm_CargarDescuentoPlanilla.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Planilla\Frm_ReporteAsistenciaOffline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Planilla\Frm_ReporteAsistenciaOffline.Designer.cs">
+      <DependentUpon>Frm_ReporteAsistenciaOffline.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteDetalleIngresoSalidaBuses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteDetalleIngresoSalidaBuses.Designer.cs">
+      <DependentUpon>Frm_ReporteDetalleIngresoSalidaBuses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteIngresoSalidaBuses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteIngresoSalidaBuses.Designer.cs">
+      <DependentUpon>Frm_ReporteIngresoSalidaBuses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_ReporteOrdenTrabajo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_ReporteOrdenTrabajo.Designer.cs">
+      <DependentUpon>Frm_ReporteOrdenTrabajo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_AgregarModeloVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_AgregarModeloVehiculo.Designer.cs">
+      <DependentUpon>frm_AgregarModeloVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_AgregarMarcaVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_AgregarMarcaVehiculo.Designer.cs">
+      <DependentUpon>frm_AgregarMarcaVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_EditarModeloVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_EditarModeloVehiculo.Designer.cs">
+      <DependentUpon>frm_EditarModeloVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_EditarMarcaVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_EditarMarcaVehiculo.Designer.cs">
+      <DependentUpon>frm_EditarMarcaVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_EditarGrupoVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_EditarGrupoVehiculo.Designer.cs">
+      <DependentUpon>frm_EditarGrupoVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_AgregarGrupoVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\frm_AgregarGrupoVehiculo.Designer.cs">
+      <DependentUpon>frm_AgregarGrupoVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_EditarMantCorrectivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_EditarMantCorrectivo.Designer.cs">
+      <DependentUpon>frm_EditarMantCorrectivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_AgregarMantCorrectivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_AgregarMantCorrectivo.Designer.cs">
+      <DependentUpon>frm_AgregarMantCorrectivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_EditarMantPreventivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_EditarMantPreventivo.Designer.cs">
+      <DependentUpon>frm_EditarMantPreventivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_AgregarMantPreventivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_AgregarMantPreventivo.Designer.cs">
+      <DependentUpon>frm_AgregarMantPreventivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_BuscarVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_BuscarVehiculo.designer.cs">
+      <DependentUpon>frm_BuscarVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_MantenimientoCorrectivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_MantenimientoCorrectivo.Designer.cs">
+      <DependentUpon>Frm_MantenimientoCorrectivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_MantenimientoPreventivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_MantenimientoPreventivo.Designer.cs">
+      <DependentUpon>Frm_MantenimientoPreventivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\Frm_RegistrarModeloVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\Frm_RegistrarModeloVehiculo.Designer.cs">
+      <DependentUpon>Frm_RegistrarModeloVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\Frm_RegistrarMarcaVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\Frm_RegistrarMarcaVehiculo.Designer.cs">
+      <DependentUpon>Frm_RegistrarMarcaVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\Frm_RegistrarGrupoVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\TablasPrincipales\Frm_RegistrarGrupoVehiculo.Designer.cs">
+      <DependentUpon>Frm_RegistrarGrupoVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\AcopioPacking\Frm_Cargar_ConsumoEnergia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\AcopioPacking\Frm_Cargar_ConsumoEnergia.Designer.cs">
+      <DependentUpon>Frm_Cargar_ConsumoEnergia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SIG\Frm_Cargar_CumplimientoCertificaciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SIG\Frm_Cargar_CumplimientoCertificaciones.Designer.cs">
+      <DependentUpon>Frm_Cargar_CumplimientoCertificaciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_CursosDeRitran.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_CursosDeRitran.Designer.cs">
+      <DependentUpon>Frm_Cargar_CursosDeRitran.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_CursosDeCapacitacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_CursosDeCapacitacion.Designer.cs">
+      <DependentUpon>Frm_Cargar_CursosDeCapacitacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_AgregarVehiculos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_AgregarVehiculos.Designer.cs">
+      <DependentUpon>frm_AgregarVehiculos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_AgregarPresentacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_AgregarPresentacion.Designer.cs">
+      <DependentUpon>frm_AgregarPresentacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_AgregarOrdenProduccion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_AgregarOrdenProduccion.Designer.cs">
+      <DependentUpon>frm_AgregarOrdenProduccion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_EditarVehiculos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\frm_EditarVehiculos.Designer.cs">
+      <DependentUpon>frm_EditarVehiculos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_EditarPresentacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_EditarPresentacion.Designer.cs">
+      <DependentUpon>frm_EditarPresentacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_EditarOrdenPoduccion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_EditarOrdenPoduccion.Designer.cs">
+      <DependentUpon>frm_EditarOrdenPoduccion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_Comedor\Frm_ImprimirQRVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Comedor\Frm_ImprimirQRVehiculo.Designer.cs">
+      <DependentUpon>Frm_ImprimirQRVehiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_Frio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_Frio.Designer.cs">
+      <DependentUpon>Frm_Reporte_Frio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_RegistrarVehiculos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_RegistrarVehiculos.Designer.cs">
+      <DependentUpon>Frm_RegistrarVehiculos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_SavePresentacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_SavePresentacion.Designer.cs">
+      <DependentUpon>Frm_SavePresentacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_SaveOrdenProduccion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_SaveOrdenProduccion.Designer.cs">
+      <DependentUpon>Frm_SaveOrdenProduccion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_CargarMotivoAccidente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_CargarMotivoAccidente.Designer.cs">
+      <DependentUpon>Frm_CargarMotivoAccidente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarCampamentoBunker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarCampamentoBunker.Designer.cs">
+      <DependentUpon>Frm_CargarCampamentoBunker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarEncuestaCampamento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarEncuestaCampamento.Designer.cs">
+      <DependentUpon>Frm_CargarEncuestaCampamento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SIG\Frm_Cargar_CumplimientoDocumentos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SIG\Frm_Cargar_CumplimientoDocumentos.Designer.cs">
+      <DependentUpon>Frm_Cargar_CumplimientoDocumentos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarAsistenciaPersonal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarAsistenciaPersonal.Designer.cs">
+      <DependentUpon>Frm_CargarAsistenciaPersonal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarInspecciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarInspecciones.Designer.cs">
+      <DependentUpon>Frm_CargarInspecciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarListaConductores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarListaConductores.Designer.cs">
+      <DependentUpon>Frm_CargarListaConductores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarListaVehiculos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarListaVehiculos.Designer.cs">
+      <DependentUpon>Frm_CargarListaVehiculos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarSubsidios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarSubsidios.Designer.cs">
+      <DependentUpon>Frm_CargarSubsidios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarEncuestaComedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_CargarEncuestaComedor.Designer.cs">
+      <DependentUpon>Frm_CargarEncuestaComedor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarEncuestaClima.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarEncuestaClima.Designer.cs">
+      <DependentUpon>Frm_CargarEncuestaClima.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarEncuestaParticipacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarEncuestaParticipacion.Designer.cs">
+      <DependentUpon>Frm_CargarEncuestaParticipacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarPotenciandoLideres.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarPotenciandoLideres.Designer.cs">
+      <DependentUpon>Frm_CargarPotenciandoLideres.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarLideresEnAccion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarLideresEnAccion.Designer.cs">
+      <DependentUpon>Frm_CargarLideresEnAccion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarCosechandoGanadores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarCosechandoGanadores.Designer.cs">
+      <DependentUpon>Frm_CargarCosechandoGanadores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarEvaluacionCampo_SA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarEvaluacionCampo_SA.Designer.cs">
+      <DependentUpon>Frm_CargarEvaluacionCampo_SA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarRiegoFertlizacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarRiegoFertlizacion.Designer.cs">
+      <DependentUpon>Frm_CargarRiegoFertlizacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarRiegoReservorio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarRiegoReservorio.Designer.cs">
+      <DependentUpon>Frm_CargarRiegoReservorio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarProgramaRiego.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarProgramaRiego.Designer.cs">
+      <DependentUpon>Frm_CargarProgramaRiego.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarRiegoProgramaPulsos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarRiegoProgramaPulsos.Designer.cs">
+      <DependentUpon>Frm_CargarRiegoProgramaPulsos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarRiegoMetroCubico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarRiegoMetroCubico.Designer.cs">
+      <DependentUpon>Frm_CargarRiegoMetroCubico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarPresupuesto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarPresupuesto.Designer.cs">
+      <DependentUpon>Frm_CargarPresupuesto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarEstacionMeteorologica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarEstacionMeteorologica.Designer.cs">
+      <DependentUpon>Frm_CargarEstacionMeteorologica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarTareoFinal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarTareoFinal.Designer.cs">
+      <DependentUpon>Frm_CargarTareoFinal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarTareoDetallado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarTareoDetallado.Designer.cs">
+      <DependentUpon>Frm_CargarTareoDetallado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Almacen\Frm_Registrar_EvInventario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Almacen\Frm_Registrar_EvInventario.Designer.cs">
+      <DependentUpon>Frm_Registrar_EvInventario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Almacen\Frm_ReporteAbastecimiento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Almacen\Frm_ReporteAbastecimiento.Designer.cs">
+      <DependentUpon>Frm_ReporteAbastecimiento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarMovimientoCanje.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarMovimientoCanje.Designer.cs">
+      <DependentUpon>Frm_CargarMovimientoCanje.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Login.Designer.cs">
+      <DependentUpon>Frm_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Menu.Designer.cs">
+      <DependentUpon>Frm_Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_presentacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_presentacion.Designer.cs">
+      <DependentUpon>Frm_presentacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarCobertura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarCobertura.Designer.cs">
+      <DependentUpon>Frm_CargarCobertura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarEficiencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarEficiencia.Designer.cs">
+      <DependentUpon>Frm_CargarEficiencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarDetalleCosechador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_CargarDetalleCosechador.Designer.cs">
+      <DependentUpon>Frm_CargarDetalleCosechador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarGrupoLabor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarGrupoLabor.Designer.cs">
+      <DependentUpon>Frm_CargarGrupoLabor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarSaldoPuntos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comunicacion\Frm_CargarSaldoPuntos.Designer.cs">
+      <DependentUpon>Frm_CargarSaldoPuntos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarProductividad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarProductividad.Designer.cs">
+      <DependentUpon>Frm_CargarProductividad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarLabores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarLabores.Designer.cs">
+      <DependentUpon>Frm_CargarLabores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarRevisionGrupo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_CargarRevisionGrupo.Designer.cs">
+      <DependentUpon>Frm_CargarRevisionGrupo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_Registrar_Trabajador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SelecDesarrollo\Frm_Registrar_Trabajador.Designer.cs">
+      <DependentUpon>Frm_Registrar_Trabajador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\DataSetSistemas.cs">
+      <DependentUpon>DataSetSistemas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\DataSetSistemas.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSistemas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_AgregarActivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_AgregarActivo.designer.cs">
+      <DependentUpon>Frm_AgregarActivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_AgregarAsignacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_AgregarAsignacion.designer.cs">
+      <DependentUpon>Frm_AgregarAsignacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_AgregarEquipo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_AgregarEquipo.designer.cs">
+      <DependentUpon>Frm_AgregarEquipo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_AgregarPeriferico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_AgregarPeriferico.designer.cs">
+      <DependentUpon>Frm_AgregarPeriferico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\frm_BuscarAsigAct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\frm_BuscarAsigAct.designer.cs">
+      <DependentUpon>frm_BuscarAsigAct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\frm_BuscarAsignacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\frm_BuscarAsignacion.designer.cs">
+      <DependentUpon>frm_BuscarAsignacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\frm_BuscarPerAct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\frm_BuscarPerAct.designer.cs">
+      <DependentUpon>frm_BuscarPerAct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\frm_BuscarPeriferico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\frm_BuscarPeriferico.designer.cs">
+      <DependentUpon>frm_BuscarPeriferico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\frm_BuscarPersonal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\frm_BuscarPersonal.designer.cs">
+      <DependentUpon>frm_BuscarPersonal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_InventarioActivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_InventarioActivo.designer.cs">
+      <DependentUpon>Frm_InventarioActivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_ModificarAsignacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_ModificarAsignacion.designer.cs">
+      <DependentUpon>Frm_ModificarAsignacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_ModificarPeriferico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_ModificarPeriferico.designer.cs">
+      <DependentUpon>Frm_ModificarPeriferico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_RegActivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_RegActivo.designer.cs">
+      <DependentUpon>Frm_RegActivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_RegAsignacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_RegAsignacion.designer.cs">
+      <DependentUpon>Frm_RegAsignacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_RegInventarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_RegInventarios.designer.cs">
+      <DependentUpon>Frm_RegInventarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_RegPeriferico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_RegPeriferico.designer.cs">
+      <DependentUpon>Frm_RegPeriferico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_Cargar_Contrato.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_Cargar_Contrato.Designer.cs">
+      <DependentUpon>Frm_Cargar_Contrato.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_Cargar_Metas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Administracion\Frm_Cargar_Metas.Designer.cs">
+      <DependentUpon>Frm_Cargar_Metas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\frm_BuscarUsuarioAPP_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\frm_BuscarUsuarioAPP_2.designer.cs">
+      <DependentUpon>frm_BuscarUsuarioAPP_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\frm_BuscarUsuarioAPP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\frm_BuscarUsuarioAPP.designer.cs">
+      <DependentUpon>frm_BuscarUsuarioAPP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SST\frm_BuscarMedicamento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SST\frm_BuscarMedicamento.designer.cs">
+      <DependentUpon>frm_BuscarMedicamento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_SSTScorcard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_SSTScorcard.Designer.cs">
+      <DependentUpon>Frm_Cargar_SSTScorcard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_AtenMed.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Cargar_AtenMed.Designer.cs">
+      <DependentUpon>Frm_Cargar_AtenMed.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Registrar_AtenMed.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_SST\Frm_Registrar_AtenMed.Designer.cs">
+      <DependentUpon>Frm_Registrar_AtenMed.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarAlmacen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarAlmacen.designer.cs">
+      <DependentUpon>Frm_AgregarAlmacen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarDiscoDuro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarDiscoDuro.designer.cs">
+      <DependentUpon>Frm_AgregarDiscoDuro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarEstadoActivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarEstadoActivo.designer.cs">
+      <DependentUpon>Frm_AgregarEstadoActivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarMarca.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarMarca.designer.cs">
+      <DependentUpon>Frm_AgregarMarca.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarMemoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarMemoria.designer.cs">
+      <DependentUpon>Frm_AgregarMemoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarModelo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarModelo.designer.cs">
+      <DependentUpon>Frm_AgregarModelo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarOrigenActivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarOrigenActivo.designer.cs">
+      <DependentUpon>Frm_AgregarOrigenActivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarPlanMovil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarPlanMovil.designer.cs">
+      <DependentUpon>Frm_AgregarPlanMovil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarProcesador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarProcesador.designer.cs">
+      <DependentUpon>Frm_AgregarProcesador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarProveedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarProveedor.designer.cs">
+      <DependentUpon>Frm_AgregarProveedor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarSisOperativo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarSisOperativo.designer.cs">
+      <DependentUpon>Frm_AgregarSisOperativo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarTipoActivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_AgregarTipoActivo.designer.cs">
+      <DependentUpon>Frm_AgregarTipoActivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegAlmacen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegAlmacen.designer.cs">
+      <DependentUpon>Frm_RegAlmacen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegDiscoDuro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegDiscoDuro.designer.cs">
+      <DependentUpon>Frm_RegDiscoDuro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegEstadoActivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegEstadoActivo.designer.cs">
+      <DependentUpon>Frm_RegEstadoActivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegMarca.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegMarca.designer.cs">
+      <DependentUpon>Frm_RegMarca.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegMemoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegMemoria.designer.cs">
+      <DependentUpon>Frm_RegMemoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegModelo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegModelo.designer.cs">
+      <DependentUpon>Frm_RegModelo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegOrigenActivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegOrigenActivo.designer.cs">
+      <DependentUpon>Frm_RegOrigenActivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegPlanMovil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegPlanMovil.designer.cs">
+      <DependentUpon>Frm_RegPlanMovil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegProcesador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegProcesador.designer.cs">
+      <DependentUpon>Frm_RegProcesador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegProveedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegProveedor.designer.cs">
+      <DependentUpon>Frm_RegProveedor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegSisOperativo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegSisOperativo.designer.cs">
+      <DependentUpon>Frm_RegSisOperativo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegTipoActivo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Componentes\Frm_RegTipoActivo.designer.cs">
+      <DependentUpon>Frm_RegTipoActivo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_AgregarArea.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_AgregarArea.designer.cs">
+      <DependentUpon>Frm_AgregarArea.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_AgregarEmpresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_AgregarEmpresa.designer.cs">
+      <DependentUpon>Frm_AgregarEmpresa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_AgregarGerencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_AgregarGerencia.designer.cs">
+      <DependentUpon>Frm_AgregarGerencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_AgregarSede.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_AgregarSede.designer.cs">
+      <DependentUpon>Frm_AgregarSede.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_RegaArea.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_RegaArea.designer.cs">
+      <DependentUpon>Frm_RegaArea.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_RegEmpresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_RegEmpresa.designer.cs">
+      <DependentUpon>Frm_RegEmpresa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_RegGerencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_RegGerencia.designer.cs">
+      <DependentUpon>Frm_RegGerencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_RegSede.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Empresa\Frm_RegSede.designer.cs">
+      <DependentUpon>Frm_RegSede.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\Frm_RolesBI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\Frm_RolesBI.designer.cs">
+      <DependentUpon>Frm_RolesBI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\Frm_RolesUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\Frm_RolesUser.designer.cs">
+      <DependentUpon>Frm_RolesUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\PruebaUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Roles\PruebaUsuario.Designer.cs">
+      <DependentUpon>PruebaUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\CrystalReportPrinUbic.cs">
+      <DependentUpon>CrystalReportPrinUbic.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reportes\Acopio\CrystalReportPrtPal.cs">
+      <DependentUpon>CrystalReportPrtPal.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_EditarMerma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_EditarMerma.Designer.cs">
+      <DependentUpon>frm_EditarMerma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_AgregarMerma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\frm_AgregarMerma.Designer.cs">
+      <DependentUpon>frm_AgregarMerma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Usuario\frm_Registrar_usuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Usuario\frm_Registrar_usuario.designer.cs">
+      <DependentUpon>frm_Registrar_usuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Usuario\Frm_RegistroPersonal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TabMaestra\Usuario\Frm_RegistroPersonal.designer.cs">
+      <DependentUpon>Frm_RegistroPersonal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Usuario\frm_Actualizar_usuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Usuario\frm_Actualizar_usuario.designer.cs">
+      <DependentUpon>frm_Actualizar_usuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Msbox\Frm_Guardar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Msbox\Frm_Notificaciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Msbox\Frm_NotificacionesCargando.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Msbox\Frm_NotificacionesGuardar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Msbox\Frm_NotificacionesPeligro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Msbox\Frm_NotificacionesPeligroImg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Msbox\Frm_Notificaciones_IS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Msbox\Frm_presentacion_cargando.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Msbox\Frm_presentacion_cargando.Designer.cs">
+      <DependentUpon>Frm_presentacion_cargando.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Planilla\Frm_HorasExtras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Planilla\Frm_HorasExtras.Designer.cs">
+      <DependentUpon>Frm_HorasExtras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Planilla\Frm_RegistrarAsistenciaDetallada.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Planilla\Frm_RegistrarAsistenciaDetallada.Designer.cs">
+      <DependentUpon>Frm_RegistrarAsistenciaDetallada.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Planilla\Frm_Registrar_AltasCeses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Planilla\Frm_Registrar_AltasCeses.Designer.cs">
+      <DependentUpon>Frm_Registrar_AltasCeses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Planilla\Frm_Registrar_PlanillaTrabajador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Planilla\Frm_Registrar_PlanillaTrabajador.Designer.cs">
+      <DependentUpon>Frm_Registrar_PlanillaTrabajador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Planilla\Frm_Registrar_Compensaciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Planilla\Frm_Registrar_Compensaciones.Designer.cs">
+      <DependentUpon>Frm_Registrar_Compensaciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Planilla\Frm_Registrar_TareajeTrabajador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Planilla\Frm_Registrar_TareajeTrabajador.Designer.cs">
+      <DependentUpon>Frm_Registrar_TareajeTrabajador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reportes\Acopio\Frm_ImprimirTarjaPT_ASA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_ImprimirTarjaPT_ASA.Designer.cs">
+      <DependentUpon>Frm_ImprimirTarjaPT_ASA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_TomaMuestra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_TomaMuestra.Designer.cs">
+      <DependentUpon>Frm_Reporte_TomaMuestra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_SaveRpto_Merma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_SaveRpto_Merma.Designer.cs">
+      <DependentUpon>Frm_SaveRpto_Merma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Administracion\Frm_Reporte_CosechaValvula.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Administracion\Frm_Reporte_CosechaValvula.Designer.cs">
+      <DependentUpon>Frm_Reporte_CosechaValvula.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_Asignacion\CrystalPrintSerieEquipo.cs">
+      <DependentUpon>CrystalPrintSerieEquipo.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reportes\Acopio\CrystalReportPalletPrint.cs">
+      <DependentUpon>CrystalReportPalletPrint.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reportes\Acopio\CrystalReportAcopio.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReportAcopio.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\DataSetAcopio.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetAcopio.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_PreFrio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_PreFrio.Designer.cs">
+      <DependentUpon>Frm_Reporte_PreFrio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_Gasificado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_Gasificado.Designer.cs">
+      <DependentUpon>Frm_Reporte_Gasificado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_PT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_PT.Designer.cs">
+      <DependentUpon>Frm_Reporte_PT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_ImprimirPallet_ASA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_ImprimirPallet_ASA.Designer.cs">
+      <DependentUpon>Frm_ImprimirPallet_ASA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_EstadoPallet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_EstadoPallet.Designer.cs">
+      <DependentUpon>Frm_Reporte_EstadoPallet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_Volcado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_Volcado.Designer.cs">
+      <DependentUpon>Frm_Reporte_Volcado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_Recepcion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_Recepcion.Designer.cs">
+      <DependentUpon>Frm_Reporte_Recepcion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\For_Impresion\Frm_CrpVetaUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\For_Impresion\Frm_CrpVetaUsuario.Designer.cs">
+      <DependentUpon>Frm_CrpVetaUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_almacen\CrystalReport_Almacen_ASA.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport_Almacen_ASA.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_almacen\DataSetAlmacen.cs">
+      <DependentUpon>DataSetAlmacen.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_almacen\DataSetAlmacen.Designer.cs">
+      <DependentUpon>DataSetAlmacen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_almacen\DataSetAlmacen1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetAlmacen.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_Asignacion\CryRep_Asignacion.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRep_Asignacion.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Asignacion\CryRep_Devolucion.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRep_Devolucion.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Asignacion\CryRep_Devolucionn.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRep_Devolucionn.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Asignacion\CryRep_Devolucionn_interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRep_Devolucionn_interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Asignacion\CryRep_Entrega.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRep_Entrega.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Asignacion\CryRep_Entrega_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRep_Entrega_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Asignacion\CryRep_Mantenimiento.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRep_Mantenimiento.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Asignacion\CryRep_Mantenimiento_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRep_Mantenimiento_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Asignacion\Ds_RepAsignacion.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Ds_RepAsignacion.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_BuscarUser\frm_BuscarUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_BuscarUser\frm_BuscarUsuario.designer.cs">
+      <DependentUpon>frm_BuscarUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_Comedor\CryRep_ComedorCocina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRep_ComedorCocina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Comedor\CryRep_Com_MarcProg.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRep_Com_MarcProg.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Comedor\DataSetComedor.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetComedor.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_Comedor\Frm_CargarFoto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Comedor\Frm_CargarFoto.Designer.cs">
+      <DependentUpon>Frm_CargarFoto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_AcopioRecepcion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_AcopioRecepcion.designer.cs">
+      <DependentUpon>Frm_AcopioRecepcion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_ImprimirUbicacionAcopio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Sistema\Frm_ImprimirUbicacionAcopio.designer.cs">
+      <DependentUpon>Frm_ImprimirUbicacionAcopio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepAlarmasEmergencia.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepAlarmasEmergencia.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepAlarmasEmergencia_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepAlarmasEmergencia_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepArnes.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepArnes.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepDuchaLavaOjos.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepDuchaLavaOjos.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepDuchaLavaOjos_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepDuchaLavaOjos_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepEscalera.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepEscalera.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepEstacionesEmergencia.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepEstacionesEmergencia.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepEstacionesEmergencia_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepEstacionesEmergencia_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepFTHombreNuevo.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepFTHombreNuevo.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepFTHombreNuevo_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepFTHombreNuevo_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepFTHombreNuevo_SantaAzul.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepFTHombreNuevo_SantaAzul.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepFTLicencia_Contratista.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepFTLicencia_Contratista.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Comedor\CryRepFotosheckCampamento.cs">
+      <DependentUpon>CryRepFotosheckCampamento.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepFTLicencia_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepFTLicencia_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepFTLicencia_SantaAzul.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepFTLicencia_SantaAzul.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepFTrabajoAltoRiesgo_Contratista.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepFTrabajoAltoRiesgo_Contratista.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepFTrabajoAltoRiesgo_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepFTrabajoAltoRiesgo_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepFTrabajoAltoRiesgo_SantaAzul.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepFTrabajoAltoRiesgo_SantaAzul.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepFTrabajoAltura_SantaAzul.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepFTrabajoAltura_SantaAzul.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepKitAntiderrame.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepKitAntiderrame.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepKitAntiderrame_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepKitAntiderrame_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepLavaOjosPortatil.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepLavaOjosPortatil.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepLavaOjosPortatil_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepLavaOjosPortatil_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepLucesEmergencia.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepLucesEmergencia.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepLucesEmergencia_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepLucesEmergencia_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CryRepSeguridadReservorio.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CryRepSeguridadReservorio.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CrystalReport_InspExtintor.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport_InspExtintor.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\CrystalReport_InspExtintor_Interandina.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport_InspExtintor_Interandina.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\DataSetFotoshecks.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetFotoshecks.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\DataSetInspecciones.cs">
+      <DependentUpon>DataSetInspecciones.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\DataSetInspecciones.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetInspecciones.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\Fotosheck\Frm_CrpPanel_imprimir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\Fotosheck\Frm_CrpPanel_imprimir.designer.cs">
+      <DependentUpon>Frm_CrpPanel_imprimir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_Comedor\Frm_FotosheckCampamento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Comedor\Frm_FotosheckCampamento.designer.cs">
+      <DependentUpon>Frm_FotosheckCampamento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\Fotosheck\Frm_Reporte_Fotosheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\Fotosheck\Frm_Reporte_Fotosheck.designer.cs">
+      <DependentUpon>Frm_Reporte_Fotosheck.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\Frm_MisInspecciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_sst\Frm_MisInspecciones.designer.cs">
+      <DependentUpon>Frm_MisInspecciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_Topico\CrystalReport_AtenMed_IA.cs">
+      <DependentUpon>CrystalReport_AtenMed_IA.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reportes\Frm_Topico\CrystalReport_AtenMed_ASA.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport_AtenMed_ASA.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Topico\DataSetTopico.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetTopico.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_RecepcionAcopio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Acopio\Frm_Reporte_RecepcionAcopio.Designer.cs">
+      <DependentUpon>Frm_Reporte_RecepcionAcopio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\Frm_Topico\Frm_Reporte_AtenMed.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Topico\Frm_Reporte_AtenMed.Designer.cs">
+      <DependentUpon>Frm_Reporte_AtenMed.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_DerechoHambiente_Registrar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_DerechoHambiente_Registrar.Designer.cs">
+      <DependentUpon>Frm_DerechoHambiente_Registrar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_JustificacionCom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_JustificacionCom.Designer.cs">
+      <DependentUpon>Frm_JustificacionCom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_MarcarCom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_MarcarCom.Designer.cs">
+      <DependentUpon>Frm_MarcarCom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_RegistrarCom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_RegistrarCom.Designer.cs">
+      <DependentUpon>Frm_RegistrarCom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Comercial\Frm_ReporteLiquidacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Comercial\Frm_ReporteLiquidacion.Designer.cs">
+      <DependentUpon>Frm_ReporteLiquidacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReportePedido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReportePedido.Designer.cs">
+      <DependentUpon>Frm_ReportePedido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_RegistrarPedido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_RegistrarPedido.Designer.cs">
+      <DependentUpon>Frm_RegistrarPedido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_Registrar_FacViaje.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_Registrar_FacViaje.Designer.cs">
+      <DependentUpon>Frm_Registrar_FacViaje.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteCom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteCom.Designer.cs">
+      <DependentUpon>Frm_ReporteCom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteInasistencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteInasistencia.Designer.cs">
+      <DependentUpon>Frm_ReporteInasistencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteJustificacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteJustificacion.Designer.cs">
+      <DependentUpon>Frm_ReporteJustificacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteProg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteProg.Designer.cs">
+      <DependentUpon>Frm_ReporteProg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteResumenCom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteResumenCom.Designer.cs">
+      <DependentUpon>Frm_ReporteResumenCom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteResumenPedProgCom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ser_Personal\Frm_ReporteResumenPedProgCom.Designer.cs">
+      <DependentUpon>Frm_ReporteResumenPedProgCom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_Registrar_MaqMantenimiento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Taller\Frm_Registrar_MaqMantenimiento.Designer.cs">
+      <DependentUpon>Frm_Registrar_MaqMantenimiento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <EmbeddedResource Include="Frm_Actualizacion.resx">
+      <DependentUpon>Frm_Actualizacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarPersonalObservado.resx">
+      <DependentUpon>Frm_CargarPersonalObservado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarTareoFinalDiario.resx">
+      <DependentUpon>Frm_CargarTareoFinalDiario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_Cargar_ProgHectarea.resx">
+      <DependentUpon>Frm_Cargar_ProgHectarea.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Almacen\Frm_ReporteAbastecimiento_Corte.resx">
+      <DependentUpon>Frm_ReporteAbastecimiento_Corte.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\FrmResumenEnvio.resx">
+      <DependentUpon>FrmResumenEnvio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\Frm_RegistrarHomologacionPresent.resx">
+      <DependentUpon>Frm_RegistrarHomologacionPresent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\CrystalReportRindeCuenta.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportRindeCuenta.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\CrystalReportPlanillaMovilidad.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportPlanillaMovilidad.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_DetalleGastoPrint.resx">
+      <DependentUpon>Frm_DetalleGastoPrint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_DetalleMovilidadPrint.resx">
+      <DependentUpon>Frm_DetalleMovilidadPrint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_Rep_RindeCuentas.resx">
+      <DependentUpon>Frm_Rep_RindeCuentas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\frm_AgregarSticker.resx">
+      <DependentUpon>frm_AgregarSticker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comercial\frm_EliminarLiquidacion.resx">
+      <DependentUpon>frm_EliminarLiquidacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comercial\Frm_RegistrarPesoPresentacion.resx">
+      <DependentUpon>Frm_RegistrarPesoPresentacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comunicacion\Frm_CargarPuntosPlanilla.resx">
+      <DependentUpon>Frm_CargarPuntosPlanilla.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarCategoria.resx">
+      <DependentUpon>frm_BuscarCategoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comercial\Frm_CargarLiquidacion.resx">
+      <DependentUpon>Frm_CargarLiquidacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comercial\frm_BuscarLiquidacion.resx">
+      <DependentUpon>frm_BuscarLiquidacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_RepDetalle_RindeGastoNisira.resx">
+      <DependentUpon>Frm_RepDetalle_RindeGastoNisira.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_RepMovilidad_RindeCuentas.resx">
+      <DependentUpon>Frm_RepMovilidad_RindeCuentas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\CrystalReportDestajoSticker.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportDestajoSticker.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\CrystalReportDestPres2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportDestPres2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\CrystalReportDestPres3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportDestPres3.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\FrmSeleccionImpresora.resx">
+      <DependentUpon>FrmSeleccionImpresora.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\Frm_ImpresionPresentDest.resx">
+      <DependentUpon>Frm_ImpresionPresentDest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\Frm_ProrrateoCajasPersona.resx">
+      <DependentUpon>Frm_ProrrateoCajasPersona.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\Frm_EnviarCuadreAExtech.resx">
+      <DependentUpon>Frm_EnviarCuadreAExtech.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\Frm_ReporteCuadreCajes.resx">
+      <DependentUpon>Frm_ReporteCuadreCajes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\Frm_CierreProcesoDia.resx">
+      <DependentUpon>Frm_CierreProcesoDia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\Frm_ReporteAvanceGrupal.resx">
+      <DependentUpon>Frm_ReporteAvanceGrupal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\Frm_ReporteDestajo.resx">
+      <DependentUpon>Frm_ReporteDestajo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Roles\frm_BuscarApp.resx">
+      <DependentUpon>frm_BuscarApp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarEmpresa2.resx">
+      <DependentUpon>frm_BuscarEmpresa2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarEstado2.resx">
+      <DependentUpon>frm_BuscarEstado2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarArea.resx">
+      <DependentUpon>frm_BuscarArea.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarPolitica.resx">
+      <DependentUpon>frm_BuscarPolitica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarEstado.resx">
+      <DependentUpon>frm_BuscarEstado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarConsumidor.resx">
+      <DependentUpon>frm_BuscarConsumidor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarGerencia.resx">
+      <DependentUpon>frm_BuscarGerencia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarTipoGasto2.resx">
+      <DependentUpon>frm_BuscarTipoGasto2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarTipoGasto.resx">
+      <DependentUpon>frm_BuscarTipoGasto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarEmpresa.resx">
+      <DependentUpon>frm_BuscarEmpresa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_CampanaConsumidor.resx">
+      <DependentUpon>Frm_CampanaConsumidor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_ClasificacionCeco.resx">
+      <DependentUpon>Frm_ClasificacionCeco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_CecoCargaMasiva.resx">
+      <DependentUpon>frm_CecoCargaMasiva.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_CargarCumplimiento.resx">
+      <DependentUpon>Frm_CargarCumplimiento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_ContCumplimientoMasivo.resx">
+      <DependentUpon>frm_ContCumplimientoMasivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_TablasMaestrasRendicion.resx">
+      <DependentUpon>Frm_TablasMaestrasRendicion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_TablasMaestras.resx">
+      <DependentUpon>Frm_TablasMaestras.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_ClasificacionPartidas.resx">
+      <DependentUpon>Frm_ClasificacionPartidas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\CrystalReportDestPresentacion.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportDestPresentacion.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\Frm_ImpresionStikerPresentacion.resx">
+      <DependentUpon>Frm_ImpresionStikerPresentacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SelecDesarrollo\Frm_Cargar_Obs_Cobertura.resx">
+      <DependentUpon>Frm_Cargar_Obs_Cobertura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_Cargar_Prod_KgProyectado.resx">
+      <DependentUpon>Frm_Cargar_Prod_KgProyectado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SST\Frm_Cargar_ProgramacionTerceros.resx">
+      <DependentUpon>Frm_Cargar_ProgramacionTerceros.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SST\Frm_Cargar_LogisticaCapacitacion.resx">
+      <DependentUpon>Frm_Cargar_LogisticaCapacitacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_PartidasCargaMasiva.resx">
+      <DependentUpon>frm_PartidasCargaMasiva.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\frm_BuscarUsuarioAPP_3.resx">
+      <DependentUpon>frm_BuscarUsuarioAPP_3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Roles\frm_versionAPP.resx">
+      <DependentUpon>frm_versionAPP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Usuario\CambiarContrasena.resx">
+      <DependentUpon>CambiarContrasena.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Usuario\RecuperarContraseña.resx">
+      <DependentUpon>RecuperarContraseña.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\frm_DetalleInsumosVehiculo.resx">
+      <DependentUpon>frm_DetalleInsumosVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\frm_EditarEficienciaMaquinaria.resx">
+      <DependentUpon>frm_EditarEficienciaMaquinaria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\frm_AgregarInsumo.resx">
+      <DependentUpon>frm_AgregarInsumo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\frm_AgregarEficienciaMaquinaria.resx">
+      <DependentUpon>frm_AgregarEficienciaMaquinaria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\Frm_EficienciaMaquinaria.resx">
+      <DependentUpon>Frm_EficienciaMaquinaria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_CampanaSucursal.resx">
+      <DependentUpon>Frm_CampanaSucursal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\Frm_MantenimientoInsumos.resx">
+      <DependentUpon>Frm_MantenimientoInsumos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\Frm_ProximosMantPreventivo.resx">
+      <DependentUpon>Frm_ProximosMantPreventivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\Frm_ReporteKilometraje.resx">
+      <DependentUpon>Frm_ReporteKilometraje.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Msbox\frm_guardando.resx">
+      <DependentUpon>frm_guardando.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Msbox\frm_dowloadExcel.resx">
+      <DependentUpon>frm_dowloadExcel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Msbox\frm_cargando.resx">
+      <DependentUpon>frm_cargando.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\Frm_RegistrarLecturaDestajo.resx">
+      <DependentUpon>Frm_RegistrarLecturaDestajo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Planilla\Frm_Registrar_VacTruncasDev.resx">
+      <DependentUpon>Frm_Registrar_VacTruncasDev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\CrystalReportDestajoUva.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportDestajoUva.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_EstadosPT.resx">
+      <DependentUpon>Frm_EstadosPT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_NuevaProgMaqPresentacion.resx">
+      <DependentUpon>Frm_NuevaProgMaqPresentacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_DestajoUva\Frm_ImpresionStiker.resx">
+      <DependentUpon>Frm_ImpresionStiker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_NuevaProgramacionPallets.resx">
+      <DependentUpon>Frm_NuevaProgramacionPallets.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_ProgMaqPresentacion.resx">
+      <DependentUpon>Frm_ProgMaqPresentacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_ProgramacionPallets.resx">
+      <DependentUpon>Frm_ProgramacionPallets.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_BrixAcidez.resx">
+      <DependentUpon>Frm_Reporte_BrixAcidez.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_ControlDefectos.resx">
+      <DependentUpon>Frm_Reporte_ControlDefectos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Contabilidad\Frm_RepDetalle_RindeCuentas.resx">
+      <DependentUpon>Frm_RepDetalle_RindeCuentas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_LiberacionPalet.resx">
+      <DependentUpon>Frm_Reporte_LiberacionPalet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_ParadasMaquina.resx">
+      <DependentUpon>Frm_Reporte_ParadasMaquina.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\For_Impresion\Frm_ImpresionVS.resx">
+      <DependentUpon>Frm_ImpresionVS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Comedor\CryRepFotosheckPlacaIA.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFotosheckPlacaIA.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Report RDLC\Transporte\printQrPlacaPv1.rdlc" />
+    <EmbeddedResource Include="Ser_Personal\Frm_CargarOcupabilidadCampExternos.resx">
+      <DependentUpon>Frm_CargarOcupabilidadCampExternos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_CargarMarcacionCampamento.resx">
+      <DependentUpon>Frm_CargarMarcacionCampamento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_CargarDescuentoPlanilla.resx">
+      <DependentUpon>Frm_CargarDescuentoPlanilla.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Planilla\Frm_ReporteAsistenciaOffline.resx">
+      <DependentUpon>Frm_ReporteAsistenciaOffline.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_ReporteDetalleIngresoSalidaBuses.resx">
+      <DependentUpon>Frm_ReporteDetalleIngresoSalidaBuses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_ReporteIngresoSalidaBuses.resx">
+      <DependentUpon>Frm_ReporteIngresoSalidaBuses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\Frm_ReporteOrdenTrabajo.resx">
+      <DependentUpon>Frm_ReporteOrdenTrabajo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\TablasPrincipales\frm_AgregarModeloVehiculo.resx">
+      <DependentUpon>frm_AgregarModeloVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\TablasPrincipales\frm_AgregarMarcaVehiculo.resx">
+      <DependentUpon>frm_AgregarMarcaVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\TablasPrincipales\frm_EditarModeloVehiculo.resx">
+      <DependentUpon>frm_EditarModeloVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\TablasPrincipales\frm_EditarMarcaVehiculo.resx">
+      <DependentUpon>frm_EditarMarcaVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\TablasPrincipales\frm_EditarGrupoVehiculo.resx">
+      <DependentUpon>frm_EditarGrupoVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\TablasPrincipales\frm_AgregarGrupoVehiculo.resx">
+      <DependentUpon>frm_AgregarGrupoVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\frm_EditarMantCorrectivo.resx">
+      <DependentUpon>frm_EditarMantCorrectivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\frm_AgregarMantCorrectivo.resx">
+      <DependentUpon>frm_AgregarMantCorrectivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\frm_EditarMantPreventivo.resx">
+      <DependentUpon>frm_EditarMantPreventivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\frm_AgregarMantPreventivo.resx">
+      <DependentUpon>frm_AgregarMantPreventivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\frm_BuscarVehiculo.resx">
+      <DependentUpon>frm_BuscarVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\Frm_MantenimientoCorrectivo.resx">
+      <DependentUpon>Frm_MantenimientoCorrectivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\Frm_MantenimientoPreventivo.resx">
+      <DependentUpon>Frm_MantenimientoPreventivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\TablasPrincipales\Frm_RegistrarModeloVehiculo.resx">
+      <DependentUpon>Frm_RegistrarModeloVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\TablasPrincipales\Frm_RegistrarMarcaVehiculo.resx">
+      <DependentUpon>Frm_RegistrarMarcaVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\TablasPrincipales\Frm_RegistrarGrupoVehiculo.resx">
+      <DependentUpon>Frm_RegistrarGrupoVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\AcopioPacking\Frm_Cargar_ConsumoEnergia.resx">
+      <DependentUpon>Frm_Cargar_ConsumoEnergia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SIG\Frm_Cargar_CumplimientoCertificaciones.resx">
+      <DependentUpon>Frm_Cargar_CumplimientoCertificaciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SST\Frm_Cargar_CursosDeRitran.resx">
+      <DependentUpon>Frm_Cargar_CursosDeRitran.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SST\Frm_Cargar_CursosDeCapacitacion.resx">
+      <DependentUpon>Frm_Cargar_CursosDeCapacitacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\frm_AgregarVehiculos.resx">
+      <DependentUpon>frm_AgregarVehiculos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\frm_AgregarPresentacion.resx">
+      <DependentUpon>frm_AgregarPresentacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\frm_AgregarOrdenProduccion.resx">
+      <DependentUpon>frm_AgregarOrdenProduccion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\frm_EditarVehiculos.resx">
+      <DependentUpon>frm_EditarVehiculos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\frm_EditarPresentacion.resx">
+      <DependentUpon>frm_EditarPresentacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\frm_EditarOrdenPoduccion.resx">
+      <DependentUpon>frm_EditarOrdenPoduccion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Comedor\Frm_ImprimirQRVehiculo.resx">
+      <DependentUpon>Frm_ImprimirQRVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_Frio.resx">
+      <DependentUpon>Frm_Reporte_Frio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\Frm_RegistrarVehiculos.resx">
+      <DependentUpon>Frm_RegistrarVehiculos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_SavePresentacion.resx">
+      <DependentUpon>Frm_SavePresentacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_SaveOrdenProduccion.resx">
+      <DependentUpon>Frm_SaveOrdenProduccion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SST\Frm_CargarMotivoAccidente.resx">
+      <DependentUpon>Frm_CargarMotivoAccidente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_CargarCampamentoBunker.resx">
+      <DependentUpon>Frm_CargarCampamentoBunker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_CargarEncuestaCampamento.resx">
+      <DependentUpon>Frm_CargarEncuestaCampamento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SIG\Frm_Cargar_CumplimientoDocumentos.resx">
+      <DependentUpon>Frm_Cargar_CumplimientoDocumentos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_CargarAsistenciaPersonal.resx">
+      <DependentUpon>Frm_CargarAsistenciaPersonal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_CargarInspecciones.resx">
+      <DependentUpon>Frm_CargarInspecciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_CargarListaConductores.resx">
+      <DependentUpon>Frm_CargarListaConductores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_CargarListaVehiculos.resx">
+      <DependentUpon>Frm_CargarListaVehiculos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_CargarSubsidios.resx">
+      <DependentUpon>Frm_CargarSubsidios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_CargarEncuestaComedor.resx">
+      <DependentUpon>Frm_CargarEncuestaComedor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comunicacion\Frm_CargarEncuestaClima.resx">
+      <DependentUpon>Frm_CargarEncuestaClima.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comunicacion\Frm_CargarEncuestaParticipacion.resx">
+      <DependentUpon>Frm_CargarEncuestaParticipacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comunicacion\Frm_CargarPotenciandoLideres.resx">
+      <DependentUpon>Frm_CargarPotenciandoLideres.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comunicacion\Frm_CargarLideresEnAccion.resx">
+      <DependentUpon>Frm_CargarLideresEnAccion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comunicacion\Frm_CargarCosechandoGanadores.resx">
+      <DependentUpon>Frm_CargarCosechandoGanadores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarEvaluacionCampo_SA.resx">
+      <DependentUpon>Frm_CargarEvaluacionCampo_SA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarRiegoFertlizacion.resx">
+      <DependentUpon>Frm_CargarRiegoFertlizacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarRiegoReservorio.resx">
+      <DependentUpon>Frm_CargarRiegoReservorio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarProgramaRiego.resx">
+      <DependentUpon>Frm_CargarProgramaRiego.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarRiegoProgramaPulsos.resx">
+      <DependentUpon>Frm_CargarRiegoProgramaPulsos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarRiegoMetroCubico.resx">
+      <DependentUpon>Frm_CargarRiegoMetroCubico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarPresupuesto.resx">
+      <DependentUpon>Frm_CargarPresupuesto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarEstacionMeteorologica.resx">
+      <DependentUpon>Frm_CargarEstacionMeteorologica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarTareoFinal.resx">
+      <DependentUpon>Frm_CargarTareoFinal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarTareoDetallado.resx">
+      <DependentUpon>Frm_CargarTareoDetallado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Almacen\Frm_Registrar_EvInventario.resx">
+      <DependentUpon>Frm_Registrar_EvInventario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Almacen\Frm_ReporteAbastecimiento.resx">
+      <DependentUpon>Frm_ReporteAbastecimiento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comunicacion\Frm_CargarMovimientoCanje.resx">
+      <DependentUpon>Frm_CargarMovimientoCanje.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Login.resx">
+      <DependentUpon>Frm_Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Menu.resx">
+      <DependentUpon>Frm_Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_presentacion.resx">
+      <DependentUpon>Frm_presentacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SelecDesarrollo\Frm_CargarCobertura.resx">
+      <DependentUpon>Frm_CargarCobertura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SelecDesarrollo\Frm_CargarEficiencia.resx">
+      <DependentUpon>Frm_CargarEficiencia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_CargarDetalleCosechador.resx">
+      <DependentUpon>Frm_CargarDetalleCosechador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SelecDesarrollo\Frm_CargarGrupoLabor.resx">
+      <DependentUpon>Frm_CargarGrupoLabor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comunicacion\Frm_CargarSaldoPuntos.resx">
+      <DependentUpon>Frm_CargarSaldoPuntos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SelecDesarrollo\Frm_CargarProductividad.resx">
+      <DependentUpon>Frm_CargarProductividad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SelecDesarrollo\Frm_CargarLabores.resx">
+      <DependentUpon>Frm_CargarLabores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SelecDesarrollo\Frm_CargarRevisionGrupo.resx">
+      <DependentUpon>Frm_CargarRevisionGrupo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SelecDesarrollo\Frm_Registrar_Trabajador.resx">
+      <DependentUpon>Frm_Registrar_Trabajador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_AgregarActivo.resx">
+      <DependentUpon>Frm_AgregarActivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_AgregarAsignacion.resx">
+      <DependentUpon>Frm_AgregarAsignacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_AgregarEquipo.resx">
+      <DependentUpon>Frm_AgregarEquipo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_AgregarPeriferico.resx">
+      <DependentUpon>Frm_AgregarPeriferico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\frm_BuscarAsigAct.resx">
+      <DependentUpon>frm_BuscarAsigAct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\frm_BuscarAsignacion.resx">
+      <DependentUpon>frm_BuscarAsignacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\frm_BuscarPerAct.resx">
+      <DependentUpon>frm_BuscarPerAct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\frm_BuscarPeriferico.resx">
+      <DependentUpon>frm_BuscarPeriferico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\frm_BuscarPersonal.resx">
+      <DependentUpon>frm_BuscarPersonal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_InventarioActivo.resx">
+      <DependentUpon>Frm_InventarioActivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_ModificarAsignacion.resx">
+      <DependentUpon>Frm_ModificarAsignacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_ModificarPeriferico.resx">
+      <DependentUpon>Frm_ModificarPeriferico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_RegActivo.resx">
+      <DependentUpon>Frm_RegActivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_RegAsignacion.resx">
+      <DependentUpon>Frm_RegAsignacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_RegInventarios.resx">
+      <DependentUpon>Frm_RegInventarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_RegPeriferico.resx">
+      <DependentUpon>Frm_RegPeriferico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_Cargar_Contrato.resx">
+      <DependentUpon>Frm_Cargar_Contrato.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Administracion\Frm_Cargar_Metas.resx">
+      <DependentUpon>Frm_Cargar_Metas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Roles\frm_BuscarUsuarioAPP_2.resx">
+      <DependentUpon>frm_BuscarUsuarioAPP_2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Roles\frm_BuscarUsuarioAPP.resx">
+      <DependentUpon>frm_BuscarUsuarioAPP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SST\frm_BuscarMedicamento.resx">
+      <DependentUpon>frm_BuscarMedicamento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SST\Frm_Cargar_SSTScorcard.resx">
+      <DependentUpon>Frm_Cargar_SSTScorcard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SST\Frm_Cargar_AtenMed.resx">
+      <DependentUpon>Frm_Cargar_AtenMed.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_SST\Frm_Registrar_AtenMed.resx">
+      <DependentUpon>Frm_Registrar_AtenMed.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarAlmacen.resx">
+      <DependentUpon>Frm_AgregarAlmacen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarDiscoDuro.resx">
+      <DependentUpon>Frm_AgregarDiscoDuro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarEstadoActivo.resx">
+      <DependentUpon>Frm_AgregarEstadoActivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarMarca.resx">
+      <DependentUpon>Frm_AgregarMarca.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarMemoria.resx">
+      <DependentUpon>Frm_AgregarMemoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarModelo.resx">
+      <DependentUpon>Frm_AgregarModelo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarOrigenActivo.resx">
+      <DependentUpon>Frm_AgregarOrigenActivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarPlanMovil.resx">
+      <DependentUpon>Frm_AgregarPlanMovil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarProcesador.resx">
+      <DependentUpon>Frm_AgregarProcesador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarProveedor.resx">
+      <DependentUpon>Frm_AgregarProveedor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarSisOperativo.resx">
+      <DependentUpon>Frm_AgregarSisOperativo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_AgregarTipoActivo.resx">
+      <DependentUpon>Frm_AgregarTipoActivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegAlmacen.resx">
+      <DependentUpon>Frm_RegAlmacen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegDiscoDuro.resx">
+      <DependentUpon>Frm_RegDiscoDuro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegEstadoActivo.resx">
+      <DependentUpon>Frm_RegEstadoActivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegMarca.resx">
+      <DependentUpon>Frm_RegMarca.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegMemoria.resx">
+      <DependentUpon>Frm_RegMemoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegModelo.resx">
+      <DependentUpon>Frm_RegModelo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegOrigenActivo.resx">
+      <DependentUpon>Frm_RegOrigenActivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegPlanMovil.resx">
+      <DependentUpon>Frm_RegPlanMovil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegProcesador.resx">
+      <DependentUpon>Frm_RegProcesador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegProveedor.resx">
+      <DependentUpon>Frm_RegProveedor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegSisOperativo.resx">
+      <DependentUpon>Frm_RegSisOperativo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Componentes\Frm_RegTipoActivo.resx">
+      <DependentUpon>Frm_RegTipoActivo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Empresa\Frm_AgregarArea.resx">
+      <DependentUpon>Frm_AgregarArea.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Empresa\Frm_AgregarEmpresa.resx">
+      <DependentUpon>Frm_AgregarEmpresa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Empresa\Frm_AgregarGerencia.resx">
+      <DependentUpon>Frm_AgregarGerencia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Empresa\Frm_AgregarSede.resx">
+      <DependentUpon>Frm_AgregarSede.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Empresa\Frm_RegaArea.resx">
+      <DependentUpon>Frm_RegaArea.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Empresa\Frm_RegEmpresa.resx">
+      <DependentUpon>Frm_RegEmpresa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Empresa\Frm_RegGerencia.resx">
+      <DependentUpon>Frm_RegGerencia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Empresa\Frm_RegSede.resx">
+      <DependentUpon>Frm_RegSede.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Roles\Frm_RolesBI.resx">
+      <DependentUpon>Frm_RolesBI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Roles\Frm_RolesUser.resx">
+      <DependentUpon>Frm_RolesUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Roles\PruebaUsuario.resx">
+      <DependentUpon>PruebaUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\CrystalReportPrinUbic.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportPrinUbic.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\CrystalReportPrtPal.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportPrtPal.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\frm_EditarMerma.resx">
+      <DependentUpon>frm_EditarMerma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\frm_AgregarMerma.resx">
+      <DependentUpon>frm_AgregarMerma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Usuario\frm_Registrar_usuario.resx">
+      <DependentUpon>frm_Registrar_usuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TabMaestra\Usuario\Frm_RegistroPersonal.resx">
+      <DependentUpon>Frm_RegistroPersonal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Usuario\frm_Actualizar_usuario.resx">
+      <DependentUpon>frm_Actualizar_usuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Msbox\Frm_Guardar.resx">
+      <DependentUpon>Frm_Guardar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Msbox\Frm_Notificaciones.resx">
+      <DependentUpon>Frm_Notificaciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Msbox\Frm_NotificacionesCargando.resx">
+      <DependentUpon>Frm_NotificacionesCargando.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Msbox\Frm_NotificacionesGuardar.resx">
+      <DependentUpon>Frm_NotificacionesGuardar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Msbox\Frm_NotificacionesPeligro.resx">
+      <DependentUpon>Frm_NotificacionesPeligro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Msbox\Frm_NotificacionesPeligroImg.resx">
+      <DependentUpon>Frm_NotificacionesPeligroImg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Msbox\Frm_Notificaciones_IS.resx">
+      <DependentUpon>Frm_Notificaciones_IS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Msbox\Frm_presentacion_cargando.resx">
+      <DependentUpon>Frm_presentacion_cargando.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Planilla\Frm_HorasExtras.resx">
+      <DependentUpon>Frm_HorasExtras.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Planilla\Frm_RegistrarAsistenciaDetallada.resx">
+      <DependentUpon>Frm_RegistrarAsistenciaDetallada.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Planilla\Frm_Registrar_AltasCeses.resx">
+      <DependentUpon>Frm_Registrar_AltasCeses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Planilla\Frm_Registrar_PlanillaTrabajador.resx">
+      <DependentUpon>Frm_Registrar_PlanillaTrabajador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Planilla\Frm_Registrar_Compensaciones.resx">
+      <DependentUpon>Frm_Registrar_Compensaciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Planilla\Frm_Registrar_TareajeTrabajador.resx">
+      <DependentUpon>Frm_Registrar_TareajeTrabajador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_ImprimirTarjaPT_ASA.resx">
+      <DependentUpon>Frm_ImprimirTarjaPT_ASA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_TomaMuestra.resx">
+      <DependentUpon>Frm_Reporte_TomaMuestra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_SaveRpto_Merma.resx">
+      <DependentUpon>Frm_SaveRpto_Merma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Administracion\Frm_Reporte_CosechaValvula.resx">
+      <DependentUpon>Frm_Reporte_CosechaValvula.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Asignacion\CrystalPrintSerieEquipo.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalPrintSerieEquipo.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\CrystalReportPalletPrint.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportPalletPrint.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\CrystalReportAcopio.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportAcopio.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_PreFrio.resx">
+      <DependentUpon>Frm_Reporte_PreFrio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_Gasificado.resx">
+      <DependentUpon>Frm_Reporte_Gasificado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_PT.resx">
+      <DependentUpon>Frm_Reporte_PT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_ImprimirPallet_ASA.resx">
+      <DependentUpon>Frm_ImprimirPallet_ASA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_EstadoPallet.resx">
+      <DependentUpon>Frm_Reporte_EstadoPallet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_Volcado.resx">
+      <DependentUpon>Frm_Reporte_Volcado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_Recepcion.resx">
+      <DependentUpon>Frm_Reporte_Recepcion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\For_Impresion\Frm_CrpVetaUsuario.resx">
+      <DependentUpon>Frm_CrpVetaUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_almacen\CrystalReport_Almacen_ASA.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport_Almacen_ASA.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Asignacion\CryRep_Asignacion.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRep_Asignacion.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Asignacion\CryRep_Devolucion.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRep_Devolucion.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Asignacion\CryRep_Devolucionn.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRep_Devolucionn.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Asignacion\CryRep_Devolucionn_interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRep_Devolucionn_interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Asignacion\CryRep_Entrega.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRep_Entrega.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Asignacion\CryRep_Entrega_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRep_Entrega_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Asignacion\CryRep_Mantenimiento.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRep_Mantenimiento.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Asignacion\CryRep_Mantenimiento_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRep_Mantenimiento_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_BuscarUser\frm_BuscarUsuario.resx">
+      <DependentUpon>frm_BuscarUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Comedor\CryRep_ComedorCocina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRep_ComedorCocina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Comedor\CryRep_Com_MarcProg.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRep_Com_MarcProg.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Comedor\Frm_CargarFoto.resx">
+      <DependentUpon>Frm_CargarFoto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_AcopioRecepcion.resx">
+      <DependentUpon>Frm_AcopioRecepcion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Sistema\Frm_ImprimirUbicacionAcopio.resx">
+      <DependentUpon>Frm_ImprimirUbicacionAcopio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepAlarmasEmergencia.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepAlarmasEmergencia.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepAlarmasEmergencia_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepAlarmasEmergencia_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepArnes.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepArnes.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepDuchaLavaOjos.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepDuchaLavaOjos.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepDuchaLavaOjos_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepDuchaLavaOjos_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepEscalera.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepEscalera.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepEstacionesEmergencia.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepEstacionesEmergencia.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepEstacionesEmergencia_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepEstacionesEmergencia_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepFTHombreNuevo.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFTHombreNuevo.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepFTHombreNuevo_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFTHombreNuevo_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepFTHombreNuevo_SantaAzul.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFTHombreNuevo_SantaAzul.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepFTLicencia_Contratista.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFTLicencia_Contratista.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Comedor\CryRepFotosheckCampamento.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFotosheckCampamento.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepFTLicencia_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFTLicencia_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepFTLicencia_SantaAzul.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFTLicencia_SantaAzul.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepFTrabajoAltoRiesgo_Contratista.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFTrabajoAltoRiesgo_Contratista.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepFTrabajoAltoRiesgo_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFTrabajoAltoRiesgo_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepFTrabajoAltoRiesgo_SantaAzul.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFTrabajoAltoRiesgo_SantaAzul.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepFTrabajoAltura_SantaAzul.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepFTrabajoAltura_SantaAzul.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepKitAntiderrame.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepKitAntiderrame.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepKitAntiderrame_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepKitAntiderrame_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepLavaOjosPortatil.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepLavaOjosPortatil.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepLavaOjosPortatil_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepLavaOjosPortatil_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepLucesEmergencia.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepLucesEmergencia.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepLucesEmergencia_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepLucesEmergencia_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CryRepSeguridadReservorio.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CryRepSeguridadReservorio.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CrystalReport_InspExtintor.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport_InspExtintor.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\CrystalReport_InspExtintor_Interandina.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport_InspExtintor_Interandina.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\Fotosheck\Frm_CrpPanel_imprimir.resx">
+      <DependentUpon>Frm_CrpPanel_imprimir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Comedor\Frm_FotosheckCampamento.resx">
+      <DependentUpon>Frm_FotosheckCampamento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\Fotosheck\Frm_Reporte_Fotosheck.resx">
+      <DependentUpon>Frm_Reporte_Fotosheck.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_sst\Frm_MisInspecciones.resx">
+      <DependentUpon>Frm_MisInspecciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Topico\CrystalReport_AtenMed_IA.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport_AtenMed_IA.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Topico\CrystalReport_AtenMed_ASA.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport_AtenMed_ASA.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Acopio\Frm_Reporte_RecepcionAcopio.resx">
+      <DependentUpon>Frm_Reporte_RecepcionAcopio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Topico\Frm_Reporte_AtenMed.resx">
+      <DependentUpon>Frm_Reporte_AtenMed.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_DerechoHambiente_Registrar.resx">
+      <DependentUpon>Frm_DerechoHambiente_Registrar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_JustificacionCom.resx">
+      <DependentUpon>Frm_JustificacionCom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_MarcarCom.resx">
+      <DependentUpon>Frm_MarcarCom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_RegistrarCom.resx">
+      <DependentUpon>Frm_RegistrarCom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Comercial\Frm_ReporteLiquidacion.resx">
+      <DependentUpon>Frm_ReporteLiquidacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_ReportePedido.resx">
+      <DependentUpon>Frm_ReportePedido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_RegistrarPedido.resx">
+      <DependentUpon>Frm_RegistrarPedido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_Registrar_FacViaje.resx">
+      <DependentUpon>Frm_Registrar_FacViaje.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_ReporteCom.resx">
+      <DependentUpon>Frm_ReporteCom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_ReporteInasistencia.resx">
+      <DependentUpon>Frm_ReporteInasistencia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_ReporteJustificacion.resx">
+      <DependentUpon>Frm_ReporteJustificacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_ReporteProg.resx">
+      <DependentUpon>Frm_ReporteProg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_ReporteResumenCom.resx">
+      <DependentUpon>Frm_ReporteResumenCom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ser_Personal\Frm_ReporteResumenPedProgCom.resx">
+      <DependentUpon>Frm_ReporteResumenPedProgCom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Taller\Frm_Registrar_MaqMantenimiento.resx">
+      <DependentUpon>Frm_Registrar_MaqMantenimiento.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Frm_Contabilidad\Dts_RendicionGasto.xsc">
+      <DependentUpon>Dts_RendicionGasto.xsd</DependentUpon>
+    </None>
+    <None Include="Frm_Contabilidad\Dts_RendicionGasto.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Dts_RendicionGasto.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Frm_Contabilidad\Dts_RendicionGasto.xss">
+      <DependentUpon>Dts_RendicionGasto.xsd</DependentUpon>
+    </None>
+    <None Include="Frm_DestajoUva\DataSet_DestajoUva.xsc">
+      <DependentUpon>DataSet_DestajoUva.xsd</DependentUpon>
+    </None>
+    <None Include="Frm_DestajoUva\DataSet_DestajoUva.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet_DestajoUva.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Frm_DestajoUva\DataSet_DestajoUva.xss">
+      <DependentUpon>DataSet_DestajoUva.xsd</DependentUpon>
+    </None>
+    <None Include="Frm_Sistema\DataSetSistemas.xsc">
+      <DependentUpon>DataSetSistemas.xsd</DependentUpon>
+    </None>
+    <None Include="Frm_Sistema\DataSetSistemas.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSistemas.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Frm_Sistema\DataSetSistemas.xss">
+      <DependentUpon>DataSetSistemas.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="Reportes\Acopio\DataSetAcopio.xsc">
+      <DependentUpon>DataSetAcopio.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Acopio\DataSetAcopio.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetAcopio.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Reportes\Acopio\DataSetAcopio.xss">
+      <DependentUpon>DataSetAcopio.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_almacen\DataSetAlmacen.xsc">
+      <DependentUpon>DataSetAlmacen.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_almacen\DataSetAlmacen.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetAlmacen1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Reportes\Frm_almacen\DataSetAlmacen.xss">
+      <DependentUpon>DataSetAlmacen.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_Asignacion\Ds_RepAsignacion.xsc">
+      <DependentUpon>Ds_RepAsignacion.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_Asignacion\Ds_RepAsignacion.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Ds_RepAsignacion.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Reportes\Frm_Asignacion\Ds_RepAsignacion.xss">
+      <DependentUpon>Ds_RepAsignacion.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_Comedor\DataSetComedor.xsc">
+      <DependentUpon>DataSetComedor.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_Comedor\DataSetComedor.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetComedor.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Reportes\Frm_Comedor\DataSetComedor.xss">
+      <DependentUpon>DataSetComedor.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_sst\DataSetFotoshecks.xsc">
+      <DependentUpon>DataSetFotoshecks.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_sst\DataSetFotoshecks.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetFotoshecks.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Reportes\Frm_sst\DataSetFotoshecks.xss">
+      <DependentUpon>DataSetFotoshecks.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_sst\DataSetInspecciones.xsc">
+      <DependentUpon>DataSetInspecciones.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_sst\DataSetInspecciones.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetInspecciones.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Reportes\Frm_sst\DataSetInspecciones.xss">
+      <DependentUpon>DataSetInspecciones.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_Topico\DataSetTopico.xsc">
+      <DependentUpon>DataSetTopico.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Frm_Topico\DataSetTopico.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetTopico.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Reportes\Frm_Topico\DataSetTopico.xss">
+      <DependentUpon>DataSetTopico.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Report RDLC\Transporte\DataSetQrPlaca.xsc">
+      <DependentUpon>DataSetQrPlaca.xsd</DependentUpon>
+    </None>
+    <None Include="Reportes\Report RDLC\Transporte\DataSetQrPlaca.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetQrPlaca.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Reportes\Report RDLC\Transporte\DataSetQrPlaca.xss">
+      <DependentUpon>DataSetQrPlaca.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CapaDatos\CapaDatos.csproj">
+      <Project>{f25642f7-55a3-46f3-90f7-5f323c2cde58}</Project>
+      <Name>CapaDatos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CapaEntidad\CapaEntidad.csproj">
+      <Project>{b6de7fad-ac3d-40d9-bc4e-d6afc8d719f1}</Project>
+      <Name>CapaEntidad</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CapaNegocio\CapaNegocio.csproj">
+      <Project>{ef7389d6-fafa-4f24-8e94-44fad60e17f3}</Project>
+      <Name>CapaNegocio</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CapaUtilidad\CapaUtilidad.csproj">
+      <Project>{9807ac53-a14a-414b-85e1-940916c694d5}</Project>
+      <Name>CapaUtilidad</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="logodani.ico" />
+    <None Include="Resources\mixkit-wrong-long-buzzer-954.wav" />
+    <None Include="Resources\mixkit-game-show-buzz-in-3090.wav" />
+    <None Include="Resources\beep-401570.wav" />
+    <None Include="Resources\mixkit_game_show_buzz_in_3090.wav" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\SkiaSharp.NativeAssets.macOS.2.88.6\build\net462\SkiaSharp.NativeAssets.macOS.targets" Condition="Exists('..\packages\SkiaSharp.NativeAssets.macOS.2.88.6\build\net462\SkiaSharp.NativeAssets.macOS.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\SkiaSharp.NativeAssets.macOS.2.88.6\build\net462\SkiaSharp.NativeAssets.macOS.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\SkiaSharp.NativeAssets.macOS.2.88.6\build\net462\SkiaSharp.NativeAssets.macOS.targets'))" />
+    <Error Condition="!Exists('..\packages\SkiaSharp.NativeAssets.Win32.2.88.6\build\net462\SkiaSharp.NativeAssets.Win32.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\SkiaSharp.NativeAssets.Win32.2.88.6\build\net462\SkiaSharp.NativeAssets.Win32.targets'))" />
+    <Error Condition="!Exists('..\packages\SkiaSharp.NativeAssets.Linux.NoDependencies.2.88.6\build\net462\SkiaSharp.NativeAssets.Linux.NoDependencies.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\SkiaSharp.NativeAssets.Linux.NoDependencies.2.88.6\build\net462\SkiaSharp.NativeAssets.Linux.NoDependencies.targets'))" />
+    <Error Condition="!Exists('..\packages\Fody.6.9.2\build\Fody.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Fody.6.9.2\build\Fody.targets'))" />
+    <Error Condition="!Exists('..\packages\Costura.Fody.6.0.0\build\Costura.Fody.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Costura.Fody.6.0.0\build\Costura.Fody.props'))" />
+    <Error Condition="!Exists('..\packages\Costura.Fody.6.0.0\build\Costura.Fody.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Costura.Fody.6.0.0\build\Costura.Fody.targets'))" />
+    <Error Condition="!Exists('..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86_64.v8-xfa.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86_64.v8-xfa.props'))" />
+  </Target>
+  <Import Project="..\packages\SkiaSharp.NativeAssets.Win32.2.88.6\build\net462\SkiaSharp.NativeAssets.Win32.targets" Condition="Exists('..\packages\SkiaSharp.NativeAssets.Win32.2.88.6\build\net462\SkiaSharp.NativeAssets.Win32.targets')" />
+  <Import Project="..\packages\SkiaSharp.NativeAssets.Linux.NoDependencies.2.88.6\build\net462\SkiaSharp.NativeAssets.Linux.NoDependencies.targets" Condition="Exists('..\packages\SkiaSharp.NativeAssets.Linux.NoDependencies.2.88.6\build\net462\SkiaSharp.NativeAssets.Linux.NoDependencies.targets')" />
+  <Import Project="..\packages\Fody.6.9.2\build\Fody.targets" Condition="Exists('..\packages\Fody.6.9.2\build\Fody.targets')" />
+  <Import Project="..\packages\Costura.Fody.6.0.0\build\Costura.Fody.targets" Condition="Exists('..\packages\Costura.Fody.6.0.0\build\Costura.Fody.targets')" />
+</Project>
